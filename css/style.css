@@ -1,0 +1,199 @@
+/* Let's do a Meeting – Testseite
+   Farben aus Claudias SVGs: Blau #476efa, Koralle #ff5f41, Mint #b9ffd6, Nachtblau #05338b */
+
+:root {
+  --primary: #476efa;
+  --primary-dark: #05338b;
+  --accent: #ff5f41;
+  --mint: #b9ffd6;
+  --text: #1f2933;
+  --muted: #52606d;
+  --bg: #ffffff;
+  --bg-soft: #f5f7ff;
+  --border: #e1e6f0;
+  --radius: 16px;
+  --max: 1080px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main { flex: 1; }
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: var(--primary); }
+a:hover { color: var(--primary-dark); }
+
+h1, h2 { line-height: 1.2; margin: 0 0 .5em; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; }
+
+.container {
+  width: 100%;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.site-header {
+  border-bottom: 1px solid var(--border);
+  background: #fff;
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  flex-wrap: wrap;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+.brand:hover { color: var(--text); }
+.brand-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--primary-dark);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  flex: none;
+}
+.brand-logo img { width: 44px; height: 44px; object-fit: contain; }
+
+.nav {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.nav a {
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 999px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+}
+.nav a:hover { background: var(--bg-soft); color: var(--primary-dark); }
+.nav a[aria-current="page"] { background: var(--primary); color: #fff; }
+
+/* Buttons */
+.button {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.button:hover { background: #e84a2d; color: #fff; }
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #eef2ff 0%, #f3fff8 55%, #fff3ef 100%);
+  padding: 64px 0;
+}
+.lead { font-size: 1.2rem; color: var(--muted); max-width: 60ch; }
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.figure {
+  border-radius: var(--radius);
+  display: grid;
+  place-items: center;
+}
+.figure img { max-height: 380px; width: auto; }
+.figure.dark { background: var(--primary-dark); padding: 24px; }
+
+/* Seitenkopf */
+.page-head {
+  background: linear-gradient(135deg, #eef2ff 0%, #f3fff8 100%);
+  padding: 48px 0 36px;
+  border-bottom: 1px solid var(--border);
+}
+
+.section { padding: 48px 0; }
+
+/* Karten */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  background: #fff;
+}
+.card p { margin: 0; color: var(--muted); }
+.card-img {
+  height: 110px;
+  border-radius: 12px;
+  background: var(--bg-soft);
+  display: grid;
+  place-items: center;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+.card-img.dark { background: var(--primary-dark); }
+.card-img img { height: 90px; width: auto; }
+
+/* Hinweis */
+.note {
+  background: #fff6cc;
+  border-left: 4px solid #f2c200;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+/* Footer */
+.site-footer {
+  background: #1f2933;
+  color: #d9e2ec;
+  padding: 24px 0;
+  font-size: .95rem;
+}
+.site-footer p { margin: 0; }
+
+/* Handy / kleine Bildschirme */
+@media (max-width: 720px) {
+  .two-col { grid-template-columns: 1fr; gap: 24px; }
+  .cards { grid-template-columns: 1fr; }
+  .hero { padding: 40px 0; }
+  .figure img { max-height: 260px; }
+  .header-inner { justify-content: center; }
+}
