@@ -1,0 +1,8 @@
+Heal the Web A und Heal the Web B
+Copyright © 2020 Rainbow Unicorn & Jakub Kanior
+
+Die Schriften stehen unter der Mozilla Public License 2.0 (MPL-2.0):
+https://www.mozilla.org/MPL/2.0/
+
+Quelle: https://github.com/rainbowunicornstudio/healtheweb-typeface
+Die Dateien hier sind unveränderte Formen der Schriften im Format WOFF2.
