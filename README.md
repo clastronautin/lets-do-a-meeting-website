@@ -7,7 +7,7 @@ Fertige statische Website: HTML, CSS und etwas JavaScript, kein Build-Schritt n�
 
 - `index.html`: Startseite mit allen Methoden
 - `kurs.html`: Kurs in 9 Schritten
-- `unterstuetzung.html`: Mehr Unterstützung
+- `unterstuetzung.html`: Mehr Unterstützung, mit sechs Projekten zum Aufklappen
 - `methoden/`: eine Seite für jede der 26 Methoden
 - `impressum.html` und `datenschutz.html`
 - `en/`: alle Seiten auf Englisch, gleicher Aufbau (`en/index.html`, `en/course.html`, `en/support.html`, `en/methods/`, `en/imprint.html`, `en/privacy.html`)
@@ -16,8 +16,8 @@ Fertige statische Website: HTML, CSS und etwas JavaScript, kein Build-Schritt n�
 ## Weitere Ordner
 
 - `css/`: `style.css` gilt für alle Seiten, dazu eine Datei je Seitenart
-- `js/`: `seite.js` gilt für alle Seiten, dazu `start.js`, `kurs.js` (englisch: `course.js`) und `methode.js`
-- `bilder/`: `…-start.webp` ist das Startbild, `…-film.webp` der Bildstreifen für die Animation
+- `js/`: `seite.js` gilt für alle Seiten, dazu `start.js`, `kurs.js` (englisch: `course.js`), `methode.js` und `unterstuetzung.js`
+- `bilder/`: `…-start.webp` ist das Startbild, `…-film.webp` der Bildstreifen für die Animation. Die Fotos der Projekte heißen nach dem Projekt, zum Beispiel `open-tower-1.webp`
 - `fonts/`: Schrift Heal the Web (MPL-2.0, siehe `fonts/LIZENZ.txt`)
 
 ## Gut zu wissen
