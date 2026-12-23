@@ -10,12 +10,13 @@ Fertige statische Website: HTML, CSS und etwas JavaScript, kein Build-Schritt n�
 - `unterstuetzung.html`: Mehr Unterstützung
 - `methoden/`: eine Seite für jede der 26 Methoden
 - `impressum.html` und `datenschutz.html`
+- `en/`: alle Seiten auf Englisch, gleicher Aufbau (`en/index.html`, `en/course.html`, `en/support.html`, `en/methods/`, `en/imprint.html`, `en/privacy.html`)
 - `about.html`, `methoden.html`, `kontakt.html`: leiten von den Adressen der alten Testseite weiter
 
 ## Weitere Ordner
 
 - `css/`: `style.css` gilt für alle Seiten, dazu eine Datei je Seitenart
-- `js/`: `seite.js` gilt für alle Seiten, dazu `start.js`, `kurs.js` und `methode.js`
+- `js/`: `seite.js` gilt für alle Seiten, dazu `start.js`, `kurs.js` (englisch: `course.js`) und `methode.js`
 - `bilder/`: `…-start.webp` ist das Startbild, `…-film.webp` der Bildstreifen für die Animation
 - `fonts/`: Schrift Heal the Web (MPL-2.0, siehe `fonts/LIZENZ.txt`)
 
@@ -23,4 +24,6 @@ Fertige statische Website: HTML, CSS und etwas JavaScript, kein Build-Schritt n�
 
 - Texte lassen sich direkt in den HTML-Dateien ändern.
 - Die Website setzt keine Cookies und lädt nichts von anderen Servern.
+- Beide Sprachen haben eigene Dateien. Eine Textänderung auf Deutsch ändert die englische Seite nicht mit.
+- Die E-Mail-Adresse steht als `mail [@] …` in den Dateien, `js/seite.js` macht daraus den Link.
 - Notizen aus dem Kurs bleiben im Browser der Person (localStorage).

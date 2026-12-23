@@ -71,3 +71,9 @@ const starte = (Klasse) => {
     e.addEventListener('pointerenter', () => { const b = e.querySelector('image.film'); if (b) { b.classList.remove('film'); b.getBoundingClientRect(); b.classList.add('film'); } });
   });
 })();
+// E-Mail-Adresse: steht in den Dateien nur als „name [@] domain“, damit einfache Bots sie nicht einsammeln. Erst hier wird daraus ein Link.
+document.querySelectorAll('a[data-post]').forEach((a) => {
+  const adresse = a.textContent.replace(' [@] ', '@');
+  a.href = 'mail' + 'to:' + adresse;
+  if (a.dataset.post === 'offen') a.textContent = adresse;
+});

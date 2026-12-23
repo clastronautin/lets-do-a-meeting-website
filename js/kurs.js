@@ -1,7 +1,8 @@
 class Component extends Seite {
 constructor(p) { super(p); this.state = { s: 0, max: 0, bsp: false, w: {}, d: {}, sp: 0 }; }
 componentDidMount() {
-try { const x = JSON.parse(window.localStorage.getItem('ldm-kurs') || 'null'); if (x && x.d) this.setState({ s: x.s || 0, max: x.max || 0, w: x.w || {}, d: x.d, sp: 1, zurueck: true }); } catch (e) { this.setState({ sp: 2 }); }
+try { const x = JSON.parse(window.localStorage.getItem('ldm-kurs') || 'null'); const art = (performance.getEntriesByType('navigation')[0] || {}).type; if (x && x.d) { const s = x.hier || art === 'reload' ? x.s || 0 : 0; window.localStorage.setItem('ldm-kurs', JSON.stringify({ s, max: x.max || 0, w: x.w || {}, d: x.d })); this.setState({ s, max: x.max || 0, w: x.w || {}, d: x.d, sp: 1, zurueck: true }); } } catch (e) { this.setState({ sp: 2 }); }
+document.addEventListener('click', (ev) => { if (!ev.target.closest || !ev.target.closest('.spr a[hreflang]')) return; const { s, max, w, d } = this.state; if (max || Object.keys(d).length || Object.keys(w).length) try { window.localStorage.setItem('ldm-kurs', JSON.stringify({ s, max, w, d, hier: 1 })); } catch (e) { /* ohne Speicher beginnt die andere Sprache vorn */ } }, true);
 }
 sichern() {
 clearTimeout(this.uhr);
