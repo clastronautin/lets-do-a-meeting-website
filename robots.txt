@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lets-do-a-meeting.com/sitemap.xml

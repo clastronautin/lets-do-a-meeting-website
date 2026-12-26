@@ -12,6 +12,8 @@ Fertige statische Website: HTML, CSS und etwas JavaScript, kein Build-Schritt n√
 - `impressum.html` und `datenschutz.html`
 - `en/`: alle Seiten auf Englisch, gleicher Aufbau (`en/index.html`, `en/course.html`, `en/support.html`, `en/methods/`, `en/imprint.html`, `en/privacy.html`)
 - `about.html`, `methoden.html`, `kontakt.html`: leiten von den Adressen der alten Testseite weiter
+- Ordner wie `werkstatt/` oder `newsletter/`: leiten von den Adressen der alten WordPress-Website weiter
+- `sitemap.xml` und `robots.txt`: Seitenliste f√ºr Suchmaschinen
 
 ## Weitere Ordner
 
