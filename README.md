@@ -9,6 +9,7 @@ Fertige statische Website: HTML, CSS und etwas JavaScript, kein Build-Schritt n�
 - `kurs.html`: Kurs in 9 Schritten
 - `unterstuetzung.html`: Mehr Unterstützung, mit sechs Projekten zum Aufklappen
 - `methoden/`: eine Seite für jede der 26 Methoden
+- `ratgeber/`: „Häufige Fragen zu Meetings“, eine Übersicht und zehn Artikel (englisch: `en/guide/`)
 - `impressum.html` und `datenschutz.html`
 - `en/`: alle Seiten auf Englisch, gleicher Aufbau (`en/index.html`, `en/course.html`, `en/support.html`, `en/methods/`, `en/imprint.html`, `en/privacy.html`)
 - `about.html`, `methoden.html`, `kontakt.html`: leiten von den Adressen der alten Testseite weiter
